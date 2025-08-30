@@ -1,0 +1,17 @@
+body{
+    background-color: blue;
+    text-align: center;
+}
+h1{
+    color: aliceblue;
+}
+h3{
+    color: aliceblue;
+}
+button{
+    background-color: red;
+    color:aliceblue;
+    width: 190px;
+    height: 60px;
+    border-radius: 20px;
+}
